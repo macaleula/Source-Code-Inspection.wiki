@@ -30,7 +30,7 @@
 <h2>1.2&nbsp;&nbsp;&nbsp; Diagrama dos Casos de Uso</h2>
 <p>&nbsp;</p>
 
-<img src="smiley.gif" alt="caso de uso">
+<img src="https://raw.githubusercontent.com/macaleula/Source-Code-Inspection/master/caso%20uso.jpg" alt="caso de uso">
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
