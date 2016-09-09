@@ -29,6 +29,9 @@
 <p>&nbsp;</p>
 <h2>1.2&nbsp;&nbsp;&nbsp; Diagrama dos Casos de Uso</h2>
 <p>&nbsp;</p>
+
+<img src="smiley.gif" alt="caso de uso">
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <h2>1.3&nbsp;&nbsp;&nbsp; Especifica&ccedil;&atilde;o dos Casos de Uso</h2>
