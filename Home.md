@@ -546,6 +546,10 @@
 <h3>1.4.1&nbsp; Tela principal</h3>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/tela%20principal.png" alt="tela principal">
+
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <h1>2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Projeto Orientado a Objetos</h1>
@@ -553,18 +557,32 @@
 <h2>2.1&nbsp;&nbsp;&nbsp; Diagrama de Classes Principal</h2>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/diagrama_classe.png" alt="diagrama_classes">
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <h2>2.2&nbsp;&nbsp;&nbsp; Diagrama de Classes de intera&ccedil;&atilde;o</h2>
-<p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/diagrama_interacao.png" alt="diagrama_interacao">
+
 <h2>2.3&nbsp;&nbsp;&nbsp; Diagrama de Seq&uuml;&ecirc;ncia &ndash; Inserir dinheiro</h2>
 <p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/diagrama_sequencia_inserir_dinheiro.png" alt="diagrama_sequencia_inserir_dinheiro">
+
 <p>&nbsp;</p>
 <h2>2.4&nbsp;&nbsp;&nbsp; Diagrama de Seq&uuml;&ecirc;ncia &ndash; Solicitar bilhete</h2>
 <p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/diagrama_sequencia_solicitar_bilhete.png" alt="diagrama_sequencia_solicitar_dinheiro">
+
 <p>&nbsp;</p>
 <h2>2.5&nbsp;&nbsp;&nbsp; Diagrama de Seq&uuml;&ecirc;ncia &ndash; Solicitar troco</h2>
 <p>&nbsp;</p>
+
+<img src="https://github.com/macaleula/Source-Code-Inspection/blob/master/diagrama_sequencia_solicitar_troco.png" alt="diagrama_sequencia_solicitar_troco">
+
 <p>&nbsp;</p>
 <p>&Eacute; importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.</p>
 <p>&nbsp;</p>
