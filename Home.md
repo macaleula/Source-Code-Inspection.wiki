@@ -183,7 +183,7 @@
 <p>&nbsp;</p>
 </td>
 <td width="288">
-<p>6. O sistema informa o saldo atual. Caso de Uso &eacute; encerrado.</p>
+<p>6. O sistema volta a tela principal. Caso de Uso &eacute; encerrado.</p>
 </td>
 </tr>
 </tbody>
