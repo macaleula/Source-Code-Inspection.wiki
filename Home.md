@@ -1,7 +1,7 @@
 
 <h1>1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Engenharia de Requisitos</h1>
 <p>&nbsp;</p>
-<p>As esta&ccedil;&otilde;es de trem freq&uuml;entemente fornecem m&aacute;quinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As m&aacute;quinas mant&ecirc;m uma soma total da quantidade de dinheiro que coletou durante toda sua opera&ccedil;&atilde;o.</p>
+<p>As esta&ccedil;&otilde;es de trem freq&uuml;entemente fornecem m&aacute;quinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. Caso o cliente insira uma quantia diferente, ele pode solicitar o troco. As m&aacute;quinas mant&ecirc;m uma soma total da quantidade de dinheiro que coletou durante toda sua opera&ccedil;&atilde;o.</p>
 <p>&nbsp;</p>
 <h2>1.1&nbsp;&nbsp;&nbsp; Cat&aacute;logo dos Atores</h2>
 <p>&nbsp;</p>
